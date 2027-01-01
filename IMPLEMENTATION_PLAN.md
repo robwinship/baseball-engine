@@ -69,7 +69,7 @@ The full list is in `collector/sources.json`.
 - [x] 3. Added the other documents: 21 searchable, 14 linked only
 - [x] 4. Age and Rep/Select filters, saved rules, status page
 - [x] 5. Daily update and deployment files. Publishing is controlled by `PUBLISH_SITE`
-- [ ] 6. Public launch at https://robwinship.github.io/baseball-engine/
+- [x] 6. Launched 2027-01-01 at https://robwinship.github.io/baseball-engine/
 
 ## Daily update
 
