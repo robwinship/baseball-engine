@@ -28,7 +28,7 @@ A coach at the diamond types "15U bat" on a phone and gets the right clause, a s
 - **Search index:** holds each clause's words without their order, plus number codes used for exact-phrase search. It is not readable as rule text, but someone determined could partly rebuild wording from it.
 - The build stops if any other rule text would be published.
 
-These limits reduce how much is copied. They do not replace permission. The site's terms (DigitalShift, 2026-07-27) bar automated collection for commercial purposes without written permission, and give no general right to reproduce content. **Ask OBA before public launch.**
+These limits reduce how much is copied. They are not permission from OBA. The site's terms (DigitalShift, 2026-07-27) bar automated collection for commercial purposes without written permission, and give no general right to reproduce content. The project owner decided on 2027-01-01 to publish as a free, non-commercial reference. That is the owner's decision; OBA has not been asked.
 
 ## Documents
 
@@ -68,19 +68,20 @@ The full list is in `collector/sources.json`.
 - [x] 2b. Owner approved the 23 facts
 - [x] 3. Added the other documents: 21 searchable, 14 linked only
 - [x] 4. Age and Rep/Select filters, saved rules, status page
-- [x] 5. Daily update and deployment files. Publishing is off
-- [ ] 6. OBA permission, then public launch
+- [x] 5. Daily update and deployment files. Publishing is controlled by `PUBLISH_SITE`
+- [ ] 6. Public launch at https://robwinship.github.io/baseball-engine/
 
 ## Daily update
 
 GitHub runs `.github/workflows/collect.yml` every morning: collect, check, build and test. If any document fails, the run fails, GitHub notifies the owner, and the site already published stays as it was.
 
-Publishing is off. To launch, after OBA gives permission:
+The site is published at https://robwinship.github.io/baseball-engine/ with this setup:
 
-1. Make the repository public, or use a paid GitHub plan. Check the commit history for personal details first.
-2. In Settings, Pages, choose "GitHub Actions" as the source.
-3. Add two repository variables: `PUBLISH_SITE` set to `true`, and `SITE_URL` set to the site address.
-4. Run "Collect and deploy" by hand once.
+1. The repository is public, which GitHub Pages needs on the free plan.
+2. In Settings, Pages, the source is "GitHub Actions".
+3. Two repository variables: `PUBLISH_SITE` is `true`, and `SITE_URL` is the site address.
+
+To publish right away, run "Collect and deploy" by hand. To stop updates, set `PUBLISH_SITE` to `false`. To take the site down, unpublish it in Settings, Pages as well.
 
 GitHub pauses scheduled runs in a public repository after 60 days without activity.
 
@@ -88,12 +89,11 @@ GitHub pauses scheduled runs in a public repository after 60 days without activi
 
 - The document list
 - Each fact
-- Creating the GitHub repository, and any public launch
+- Changing who can see the repository or the site
 - Contact with OBA
 
-## Ready to launch when
+## Launch checks
 
-- OBA permission is recorded
 - All checks in `README.md` pass, and the site was built with `npm run index`, not the review build
 - 20 random clauses match the official PDFs
 - Searching, filtering, saving a rule and opening a PDF have been tried on an iPhone

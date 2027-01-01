@@ -3,6 +3,8 @@
 Unofficial quick search for Ontario baseball rules. Results show a short excerpt and link to the official PDF.
 Not affiliated with or endorsed by Baseball Ontario.
 
+Site: https://robwinship.github.io/baseball-engine/
+
 ## Setup
 
 ```powershell
@@ -46,7 +48,6 @@ npm run test:e2e   # uses installed Chrome; build first
 
 ## Rules for this project
 
-- Do not publish the site until OBA has given permission.
 - Excerpts: at most 120 characters and half of a clause.
 - Full rule text stays in `collector/.cache/`, which Git ignores. Never commit it.
 - `npm run index` stops if anything beyond the approved excerpts would be published.
