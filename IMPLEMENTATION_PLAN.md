@@ -28,7 +28,7 @@ A coach at the diamond types "15U bat" on a phone and gets the right clause, a s
 - **Search index:** holds each clause's words without their order, plus number codes used for exact-phrase search. It is not readable as rule text, but someone determined could partly rebuild wording from it.
 - The build stops if any other rule text would be published.
 
-These limits reduce how much is copied. They are not permission from OBA. The site's terms (DigitalShift, 2026-07-27) bar automated collection for commercial purposes without written permission, and give no general right to reproduce content. The project owner decided on 2027-01-01 to publish as a free, non-commercial reference. That is the owner's decision; OBA has not been asked.
+These limits reduce how much is copied. They are not permission from OBA. The site's terms (DigitalShift, 2026-07-27) bar automated collection for commercial purposes without written permission, and give no general right to reproduce content. The project owner decided on 2027-01-01 to publish as a free, non-commercial reference. That is the owner's decision. No permission from OBA is recorded here.
 
 ## Documents
 
