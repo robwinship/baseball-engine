@@ -1,0 +1,22 @@
+[project]
+name = "baseball-engine-collector"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.27", "beautifulsoup4>=4.12", "pdfplumber>=0.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["collector"]
+
+[tool.pytest.ini_options]
+testpaths = ["collector/tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

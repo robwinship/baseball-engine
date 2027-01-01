@@ -1,0 +1,375 @@
+{
+  "documents": [
+    {
+      "id": "oba-procedures-playing-rules",
+      "title": "OBA Procedures & Playing Rules",
+      "page": "https://www.playoba.ca/bylaws-playing-rules",
+      "label": "OBA Procedures & Playing Rules",
+      "stream": "All",
+      "category": "Playing rules",
+      "mode": "index",
+      "split": "contents"
+    },
+    {
+      "id": "arm-care-rules",
+      "title": "Arm Care Rules",
+      "page": "https://www.playoba.ca/bylaws-playing-rules",
+      "label": "Arm Care Rules",
+      "stream": "All",
+      "category": "Playing rules",
+      "mode": "index",
+      "split": "numbers"
+    },
+    {
+      "id": "rep-8u-9u-rules",
+      "title": "8U/9U Rep Playing Rules",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "8U/9U Playing Rules",
+      "stream": "Rep",
+      "category": "Playing rules",
+      "mode": "index",
+      "split": "numbers",
+      "divisions": [
+        "8U",
+        "9U"
+      ],
+      "season": "2026"
+    },
+    {
+      "id": "rep-10u-11u-rules",
+      "title": "10U/11U Rep Playing Rules",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "10U/11U Playing Rules",
+      "stream": "Rep",
+      "category": "Playing rules",
+      "mode": "index",
+      "split": "numbers",
+      "divisions": [
+        "10U",
+        "11U"
+      ],
+      "season": "2026"
+    },
+    {
+      "id": "rep-procedures-playing-rules",
+      "title": "Rep Procedures & Playing Rules",
+      "page": "https://www.playoba.ca/bylaws-playing-rules",
+      "label": "Rep Procedures & Playing Rules",
+      "stream": "Rep",
+      "category": "Playing rules",
+      "mode": "index",
+      "split": "contents"
+    },
+    {
+      "id": "rep-tournament-rules",
+      "title": "Rep Tournament Rules",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "Rep Tournament Rules",
+      "stream": "Rep",
+      "category": "Tournaments",
+      "mode": "index",
+      "split": "numbers",
+      "season": "2026"
+    },
+    {
+      "id": "select-rules",
+      "title": "Select Tournament Rule Package",
+      "page": "https://www.playoba.ca/select",
+      "label": "Select Tournament Rule Package (including Arm Care) (PDF)",
+      "stream": "Select",
+      "category": "Playing rules",
+      "mode": "index",
+      "split": "contents",
+      "season": "2026"
+    },
+    {
+      "id": "bench-restriction",
+      "title": "Progressive Discipline (Bench Restriction) Rule",
+      "page": "https://www.playoba.ca/rules-of-baseball",
+      "label": "Progressive Discipline (Bench Restriction) Rule",
+      "stream": "All",
+      "category": "Playing rules",
+      "mode": "index",
+      "split": "numbers"
+    },
+    {
+      "id": "rep-host-package",
+      "title": "Rep Tournament Host Package",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "Rep Tournament Host Package",
+      "stream": "Rep",
+      "category": "Tournaments",
+      "mode": "link_only"
+    },
+    {
+      "id": "oba-by-laws",
+      "title": "OBA By-Laws",
+      "page": "https://www.playoba.ca/bylaws-playing-rules",
+      "label": "OBA By-Laws",
+      "stream": "All",
+      "category": "By-laws",
+      "mode": "index",
+      "split": "contents"
+    },
+    {
+      "id": "coach-code",
+      "title": "Coach Code of Conduct",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Code of Conduct: Coach",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "parent-code",
+      "title": "Parent Code of Conduct",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Code of Conduct: Parent",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "player-code",
+      "title": "Player Code of Conduct",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Code of Conduct: Player",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "umpire-code",
+      "title": "Umpire Code of Conduct",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Code of Conduct: Umpire",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "event-conduct",
+      "title": "Event Conduct Policy",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Event Conduct",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "first-aider",
+      "title": "First Aider Rule",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "First Aider Rule",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "live-stream",
+      "title": "Live Stream & Video Recording Policy",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Live Stream & Video Recording Policy",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "music",
+      "title": "Position on Music at Games",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Position on Music at Games",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "removal-from-sport",
+      "title": "Removal From Sport Protocol (concussion)",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Removal From Sport Protocol",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "dressing-room",
+      "title": "Safe Dressing Room Policy",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Safe Dressing Room Policy",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "social-media",
+      "title": "Social Media Policy",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Social Media",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "supervision",
+      "title": "Supervision Policy (Rule of Two)",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Supervision (Rule of 2)",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "index",
+      "split": "headings"
+    },
+    {
+      "id": "concussion",
+      "title": "Concussion Management & Return to Play",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Concussion Management & Return to Play",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "link_only"
+    },
+    {
+      "id": "sport-integrity",
+      "title": "Sport Integrity Policy Suite",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Sport Integrity Policy Suite",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "link_only"
+    },
+    {
+      "id": "volunteer-screening",
+      "title": "Volunteer Screening Policy",
+      "page": "https://www.playoba.ca/oba-policies",
+      "label": "Volunteer Screening Policy",
+      "stream": "All",
+      "category": "Policy",
+      "mode": "link_only"
+    },
+    {
+      "id": "pitching-sheet-11u",
+      "title": "11U Pitching Records Sheet (pitch count)",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "11U Pitching Records Sheet",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only",
+      "divisions": [
+        "10U",
+        "11U"
+      ]
+    },
+    {
+      "id": "pitching-sheet-13u",
+      "title": "13U Pitching Records Sheet (pitch count)",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "13U Pitching Records Sheet",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only",
+      "divisions": [
+        "12U",
+        "13U"
+      ]
+    },
+    {
+      "id": "pitching-sheet-15u",
+      "title": "15U Pitching Records Sheet (pitch count)",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "15U Pitching Records Sheet",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only",
+      "divisions": [
+        "14U",
+        "15U"
+      ]
+    },
+    {
+      "id": "pitching-sheet-18u",
+      "title": "18U Pitching Records Sheet (pitch count)",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "18U Pitching Records Sheet",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only",
+      "divisions": [
+        "16U",
+        "17U",
+        "18U"
+      ]
+    },
+    {
+      "id": "pitching-sheet-22u",
+      "title": "22U Pitching Records Sheet (pitch count)",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "22U Pitching Records Sheet",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only",
+      "divisions": [
+        "19U",
+        "20U",
+        "21U",
+        "22U"
+      ]
+    },
+    {
+      "id": "tournament-pitch-record",
+      "title": "Tournament Pitch Count Record",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "Tournament Pitch Count Record",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only"
+    },
+    {
+      "id": "injury-form",
+      "title": "Injury Report Form",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "Injury Report Form",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only"
+    },
+    {
+      "id": "claim-form",
+      "title": "Sport Accident Claim Form (insurance)",
+      "page": "https://www.playoba.ca/tournament-host-resources",
+      "label": "Sport Accident Claim Form",
+      "stream": "All",
+      "category": "Forms",
+      "mode": "link_only"
+    },
+    {
+      "id": "ondeck-rules",
+      "title": "ONDeck: 2026 OBA playing rules",
+      "page": "https://www.playoba.ca/bylaws-playing-rules",
+      "label": "THE 2026 OBA playing rules are AVAILABLE in ONDECK!",
+      "stream": "All",
+      "category": "ONDeck",
+      "mode": "link_only"
+    },
+    {
+      "id": "ondeck-select",
+      "title": "ONDeck: Select procedures & playing rules",
+      "page": "https://www.playoba.ca/bylaws-playing-rules",
+      "label": "OnDeck link to Select Procedures & Playing Rules",
+      "stream": "Select",
+      "category": "ONDeck",
+      "mode": "link_only"
+    }
+  ]
+}

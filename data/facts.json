@@ -1,0 +1,251 @@
+[
+  {
+    "id": "bat-size",
+    "clause": "oba-procedures-playing-rules:A11.01:a",
+    "divisions": [],
+    "text": "Bat barrel: 2 3/4 inches across at most.",
+    "checked": true,
+    "source": "0330849cc370294014c50fc3d780db08286a7987d5d8d9836e67a55e0a0f1c61"
+  },
+  {
+    "id": "bat-12u-13u",
+    "clause": "oba-procedures-playing-rules:A11.01:b(i)",
+    "divisions": [
+      "12U",
+      "13U"
+    ],
+    "text": "12U and 13U: metal bats need a 1.15 BPF or USA Baseball marking. Drop of up to -10.",
+    "checked": true,
+    "source": "c1fc552440368fb2cb1809aabb6c548e2674631c5ec9378687eaa3bb47323550"
+  },
+  {
+    "id": "bat-14u-15u",
+    "clause": "oba-procedures-playing-rules:A11.01:b(ii)",
+    "divisions": [
+      "14U",
+      "15U"
+    ],
+    "text": "14U and 15U: wood or non-wood. Non-wood drop: -5 or less.",
+    "checked": true,
+    "source": "1e76dab83e7c554b0cef4f42f65bce35e65b2b66817d196d35cf1cacb9dca770"
+  },
+  {
+    "id": "bat-16u-up",
+    "clause": "oba-procedures-playing-rules:A11.01:b(iii)",
+    "divisions": [
+      "16U",
+      "17U",
+      "18U",
+      "19U",
+      "20U",
+      "21U",
+      "22U",
+      "23U",
+      "Senior"
+    ],
+    "text": "16U and up: wood, wood composite or wood-like only. No metal parts in a composite bat.",
+    "checked": true,
+    "source": "32ddef52703aa1b720a0a70916caf03a3423028e7c8b7b5a75b95154dc597dcc"
+  },
+  {
+    "id": "base-2027",
+    "clause": "oba-procedures-playing-rules:A10.01:intro",
+    "divisions": [
+      "8U",
+      "9U",
+      "10U",
+      "11U"
+    ],
+    "text": "11U and under: safety base mandatory from the 2027 season.",
+    "checked": true,
+    "source": "63618590dcfe46e3f08be659a7fff1359c60c7b765d857a47d85e07d446dbd60"
+  },
+  {
+    "id": "base-colours",
+    "clause": "oba-procedures-playing-rules:A10.01:b",
+    "divisions": [],
+    "text": "Batted ball at first: fielder uses white, batter-runner uses orange.",
+    "checked": true,
+    "source": "50328d2ac2dcce8483760985544162a5bc0d2c9f83964544384f21c7cd39ece0"
+  },
+  {
+    "id": "pitches-9u",
+    "clause": "oba-procedures-playing-rules:A13.01:d",
+    "divisions": [
+      "9U"
+    ],
+    "text": "9U: 50 pitches a day at most. Rest days: 1-20 = 0, 21-35 = 1, 36-50 = 2.",
+    "checked": true,
+    "source": "8f0e9fc147903d571f8341dc18d1694f777cf4ad37a1d8534ade9269618a3ee7"
+  },
+  {
+    "id": "pitches-11u",
+    "clause": "oba-procedures-playing-rules:A13.01:d",
+    "divisions": [
+      "10U",
+      "11U"
+    ],
+    "text": "10U and 11U: 75 pitches a day at most. Rest days: 1-25 = 0, 26-40 = 1, 41-55 = 2, 56-65 = 3, 66-75 = 4.",
+    "checked": true,
+    "source": "8f0e9fc147903d571f8341dc18d1694f777cf4ad37a1d8534ade9269618a3ee7"
+  },
+  {
+    "id": "pitches-13u",
+    "clause": "oba-procedures-playing-rules:A13.01:d",
+    "divisions": [
+      "12U",
+      "13U"
+    ],
+    "text": "12U and 13U: 85 pitches a day at most. Rest days: 1-30 = 0, 31-45 = 1, 46-60 = 2, 61-75 = 3, 76-85 = 4.",
+    "checked": true,
+    "source": "8f0e9fc147903d571f8341dc18d1694f777cf4ad37a1d8534ade9269618a3ee7"
+  },
+  {
+    "id": "pitches-15u",
+    "clause": "oba-procedures-playing-rules:A13.01:d",
+    "divisions": [
+      "14U",
+      "15U"
+    ],
+    "text": "14U and 15U: 95 pitches a day at most. Rest days: 1-35 = 0, 36-50 = 1, 51-65 = 2, 66-80 = 3, 81-95 = 4.",
+    "checked": true,
+    "source": "8f0e9fc147903d571f8341dc18d1694f777cf4ad37a1d8534ade9269618a3ee7"
+  },
+  {
+    "id": "pitches-18u",
+    "clause": "oba-procedures-playing-rules:A13.01:d",
+    "divisions": [
+      "16U",
+      "17U",
+      "18U"
+    ],
+    "text": "16U to 18U: 105 pitches a day at most. Rest days: 1-40 = 0, 41-55 = 1, 56-70 = 2, 71-85 = 3, 86-105 = 4.",
+    "checked": true,
+    "source": "8f0e9fc147903d571f8341dc18d1694f777cf4ad37a1d8534ade9269618a3ee7"
+  },
+  {
+    "id": "pitches-22u",
+    "clause": "oba-procedures-playing-rules:A13.01:d",
+    "divisions": [
+      "19U",
+      "20U",
+      "21U",
+      "22U"
+    ],
+    "text": "19U to 22U: 115 pitches a day at most. Rest days: 1-45 = 0, 46-60 = 1, 61-75 = 2, 76-90 = 3, 91-115 = 4.",
+    "checked": true,
+    "source": "8f0e9fc147903d571f8341dc18d1694f777cf4ad37a1d8534ade9269618a3ee7"
+  },
+  {
+    "id": "rest-count",
+    "clause": "oba-procedures-playing-rules:A13.01:f",
+    "divisions": [],
+    "text": "Rest days start the day after the game. One rest day after Friday means back on Sunday.",
+    "checked": true,
+    "source": "8e9255cb3f1ddc54fbf1d585e6510352b2bac67cef8f31368a33c74d6a449c5d"
+  },
+  {
+    "id": "two-games",
+    "clause": "oba-procedures-playing-rules:A13.01:i",
+    "divisions": [],
+    "text": "Second game the same day: only if game one stayed within the no-rest pitch limit. Two games in two days is the most.",
+    "checked": true,
+    "source": "8ac8b9e6645cd65a56d77cca70659e8c7415c71b0565dee40179d6953e66aee3"
+  },
+  {
+    "id": "three-days",
+    "clause": "oba-procedures-playing-rules:A13.01:m",
+    "divisions": [],
+    "text": "Third day in a row: only if all three days together stay within the no-rest limit. Never four days in a row.",
+    "checked": true,
+    "source": "32ec0d26f74ad5e2dbae2bab427ad27ec1a7dbdc060c6e18803d968c2caf6d32"
+  },
+  {
+    "id": "pitch-catch",
+    "clause": "oba-procedures-playing-rules:A13.01:n",
+    "divisions": [],
+    "text": "Pitch or catch, not both, on the same day.",
+    "checked": true,
+    "source": "eeb4e2bec2fda7569e603b494d903ea7dcbd171a1f5fedfa8b5d07b2f0c93417"
+  },
+  {
+    "id": "age-8",
+    "clause": "oba-procedures-playing-rules:A13.01:o(i)",
+    "divisions": [
+      "8U"
+    ],
+    "text": "Age 8 or younger: no pitching.",
+    "checked": true,
+    "source": "0fc53c2bcf66b134701ced95bcca41383d3dec03ab229bbe417bdade64d0f2ae"
+  },
+  {
+    "id": "age-9-callup",
+    "clause": "oba-procedures-playing-rules:A13.01:o(ii)",
+    "divisions": [
+      "10U",
+      "11U"
+    ],
+    "text": "Age 9, called up to 10U or 11U: no pitching.",
+    "checked": true,
+    "source": "1124d74f5eb30c53480d0518593a5cfd57a1abd0eeba862f68319bc05414b7c1"
+  },
+  {
+    "id": "age-9-rostered",
+    "clause": "oba-procedures-playing-rules:A13.01:o(iii)",
+    "divisions": [
+      "10U",
+      "11U"
+    ],
+    "text": "Age 9, on a 10U or 11U roster: 50 pitches a day at most. Rest days: 1-20 = 0, 21-35 = 1, 36-50 = 2.",
+    "checked": true,
+    "source": "6d4494083f6fb68353157341a4e4c57a31f3fa75ec4c2f0b88da0e0444212da4"
+  },
+  {
+    "id": "arm-care-penalty",
+    "clause": "oba-procedures-playing-rules:A13.02:a(i)",
+    "divisions": [],
+    "text": "Arm care violation: head coach ejected plus 5 games suspended. Pitcher comes off the mound. Play goes on.",
+    "checked": true,
+    "source": "6ebf846cadcc39503e547fd4ee7c1968a5a8bbf4e18e55755afa0558842ab5ee"
+  },
+  {
+    "id": "no-pitchers",
+    "clause": "oba-procedures-playing-rules:A13.02:d",
+    "divisions": [],
+    "text": "No eligible pitchers left: forfeit, scored 7-0.",
+    "checked": true,
+    "source": "584d799ab2c723f11e3ed58cce1fa8cd7a88c9ceb9ff57fef6a07045ca70c893"
+  },
+  {
+    "id": "ejection",
+    "clause": "oba-procedures-playing-rules:A5.02:b",
+    "divisions": [],
+    "text": "Ejected: miss the next scheduled game that counts (exhibitions do not). A longer suspension is possible.",
+    "checked": true,
+    "source": "bc1bee6c3e8364414751c025a6c6433f9bbcf3573995b421c06da77f8c9b2b29"
+  },
+  {
+    "id": "bench-coach",
+    "clause": "oba-procedures-playing-rules:A8.01:d",
+    "divisions": [
+      "8U",
+      "9U",
+      "10U",
+      "11U",
+      "12U",
+      "13U",
+      "14U",
+      "15U",
+      "16U",
+      "17U",
+      "18U",
+      "19U",
+      "20U",
+      "21U",
+      "22U"
+    ],
+    "text": "22U and under: no certified, listed coach or manager on the bench means a forfeit.",
+    "checked": true,
+    "source": "ff3cae9c0488280d8bac8e5857c00e9404231135fbb525b2ceac8ec1f97bdd1d"
+  }
+]
